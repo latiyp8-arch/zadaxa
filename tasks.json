@@ -1,0 +1,46 @@
+[
+  {
+    "description": "Прочитать статью по Python",
+    "type": "study"
+  },
+  {
+    "description": "Сделать зарядку 15 минут",
+    "type": "sport"
+  },
+  {
+    "description": "Написать еженедельный отчёт",
+    "type": "work"
+  },
+  {
+    "description": "Изучить новый модуль библиотеки",
+    "type": "study"
+  },
+  {
+    "description": "Пробежка на свежем воздухе",
+    "type": "sport"
+  },
+  {
+    "description": "Провести встречу с командой",
+    "type": "work"
+  },
+  {
+    "description": "Решить задачу на алгоритмы",
+    "type": "study"
+  },
+  {
+    "description": "Планка 3 подхода",
+    "type": "sport"
+  },
+  {
+    "description": "Составить список дел на завтра",
+    "type": "work"
+  },
+  {
+    "description": "Отдых",
+    "type": "study"
+  },
+  {
+    "description": "Посетить матч Ак Барс - Металлург",
+    "type": "sport"
+  }
+]
